@@ -6,3 +6,6 @@ open [https://lightsail.aws.amazon.com/ls/webapp/home/instances](https://lightsa
 
 <img width="1303" alt="image" src="https://user-images.githubusercontent.com/15868458/230761154-7a63bdd8-69c8-481d-a6d7-befe54ba1aa4.png">
 
+![creat-instance](https://user-images.githubusercontent.com/15868458/230762189-30cbe12e-20fa-44d9-96ea-0537fdfc255a.png)
+
+
