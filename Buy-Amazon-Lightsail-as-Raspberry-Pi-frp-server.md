@@ -9,3 +9,6 @@ open [https://lightsail.aws.amazon.com/ls/webapp/home/instances](https://lightsa
 ![creat-instance](https://user-images.githubusercontent.com/15868458/230762189-30cbe12e-20fa-44d9-96ea-0537fdfc255a.png)
 
 
+- Easy Connect to instance
+
+<img width="623" alt="image" src="https://user-images.githubusercontent.com/15868458/230763055-a4a3611c-963e-41b4-947c-839c37a284ca.png">
