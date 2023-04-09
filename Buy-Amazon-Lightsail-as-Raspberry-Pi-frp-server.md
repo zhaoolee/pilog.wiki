@@ -1,3 +1,8 @@
+Login in you Amazon Account
+
 ##  Amazon Lightsail
 
-open https://aws.amazon.com/lightsail/pricing/
+open [https://lightsail.aws.amazon.com/ls/webapp/home/instances](https://lightsail.aws.amazon.com/ls/webapp/home/instances)  and click **create instance**
+
+<img width="1303" alt="image" src="https://user-images.githubusercontent.com/15868458/230761154-7a63bdd8-69c8-481d-a6d7-befe54ba1aa4.png">
+
