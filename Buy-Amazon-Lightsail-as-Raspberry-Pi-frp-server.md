@@ -46,8 +46,7 @@ ssh -i LightsailDefaultKey-us-east-1.pem ubuntu@54.******.82
 
 ![image](https://user-images.githubusercontent.com/15868458/230763467-e8c8a5b9-f744-4130-92e5-8d666b64724b.png)
 
-## set the password for user who name 「ubuntu」
-
+## Set the password for user who name "ubuntu"
 
 
 ```
